@@ -4,9 +4,9 @@ Agent skills I use across repos. Works with Claude Code (plugin) and any agent t
 
 ## Skills
 
-| Skill | What it does |
-| --- | --- |
-| [`pr-screenshots`](skills/pr-screenshots/SKILL.md) | Captures stable before/after screenshots, uploads them to an image-only branch of the same repo, and prints a `Screen \| Figma \| Before \| After \| Diff` table for the PR body. The Diff column has the changed-pixel ratio, a red overlay, and cropped before\|after close-ups. |
+| Skill | What it does | Result |
+| --- | --- | --- |
+| [`pr-screenshots`](skills/pr-screenshots/SKILL.md) | Captures stable before/after screenshots, uploads them to an image-only branch of the same repo, and prints a `Screen \| Figma \| Before \| After \| Diff` table for the PR body. The Diff column has the changed-pixel ratio, a red overlay, and cropped before\|after close-ups. | <img src="docs/pr-screenshots-result.png" width="480" alt="PR body table with Figma, Before, After and Diff columns"> |
 
 ## Install
 
