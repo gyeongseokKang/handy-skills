@@ -1,0 +1,8 @@
+{
+  "name": "handy-skills",
+  "description": "Handy agent skills: PR before/after screenshot tables with visual diffs.",
+  "version": "0.1.0",
+  "author": { "name": "gyeongseokKang" },
+  "repository": "https://github.com/gyeongseokKang/handy-skills",
+  "license": "MIT"
+}

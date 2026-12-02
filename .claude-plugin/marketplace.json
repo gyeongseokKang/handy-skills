@@ -1,0 +1,11 @@
+{
+  "name": "handy-skills",
+  "owner": { "name": "gyeongseokKang" },
+  "plugins": [
+    {
+      "name": "handy-skills",
+      "source": "./",
+      "description": "Handy agent skills: PR before/after screenshot tables with visual diffs."
+    }
+  ]
+}
